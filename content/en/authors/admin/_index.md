@@ -27,7 +27,7 @@ highlight_name: true
 website: ""
 ---
 
-Welcome! My name is Pedro Abelin. I hold a Ph.D. in Government and Politics from the University of Maryland (2026). I am a postdoctoral researcher at the National Institute of Science and Technology on Transformations of Participation, Associativism and Contentious Politics (INCT Participa) and a UNESCO consultant in Brazil, working with the Executive Secretariat of the Ministry of Education. I am also a member of the [Interdisciplinary Laboratory of Computational Social Science (iLCSS)](https://ilcss.umd.edu) at the University of Maryland and of the Resocie research group at the University of Brasília.
+Welcome! My name is Pedro Abelin. I hold a Ph.D. in Government and Politics from the University of Maryland (2026). I am a postdoctoral researcher at the National Institute of Science and Technology on Transformations of Participation, Associativism and Contentious Politics (INCT Participa) and a UNESCO consultant in Brazil, working with the Executive Secretariat of the Ministry of Education. I am also a member of the [Interdisciplinary Laboratory of Computational Social Science (iLCSS)](https://ilcss.umd.edu) at the University of Maryland and of the [Resocie](https://resocie.org) research group at the University of Brasília.
 
 My research centers on international political economy, comparative political behavior, and political communication, with a regional focus on Latin America. I study Brazil–China relations, populism, and how media consumption shapes political attitudes and behavior in polarized environments.
 
