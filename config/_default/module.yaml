@@ -23,3 +23,10 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+  # Serve uploads (CVs) under each language prefix too, since Hugo prefixes menu URLs with /pt/ and /es/
+  - source: static
+    target: static
+  - source: static/uploads
+    target: static/pt/uploads
+  - source: static/uploads
+    target: static/es/uploads
