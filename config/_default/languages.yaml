@@ -1,22 +1,88 @@
 # Languages
-#   Create a section for each of your site's languages.
-#   Documentation: https://docs.hugoblox.com/reference/language/
+# Documentation: https://docs.hugoblox.com/reference/language/
 
-# Default language
 en:
   languageCode: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  languageName: English
+  contentDir: content/en
+  weight: 1
+  menus:
+    main:
+      - name: Home
+        url: /
+        weight: 10
+      - name: Research
+        url: /research/
+        weight: 20
+      - name: Teaching
+        url: /teaching/
+        weight: 30
+      - name: Writing
+        url: /writing/
+        weight: 40
+      - name: Media
+        url: /media/
+        weight: 50
+      - name: CV
+        url: /uploads/pedro_abelin_cv.pdf
+        weight: 60
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  languageCode: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+pt:
+  languageCode: pt-br
+  languageName: Português
+  contentDir: content/pt
+  weight: 2
+  params:
+    locale:
+      date_format: '02/01/2006'
+      time_format: '15:04'
+  menus:
+    main:
+      - name: Início
+        url: /pt/
+        weight: 10
+      - name: Pesquisa
+        url: /pt/research/
+        weight: 20
+      - name: Ensino
+        url: /pt/teaching/
+        weight: 30
+      - name: Textos
+        url: /pt/writing/
+        weight: 40
+      - name: Mídia
+        url: /pt/media/
+        weight: 50
+      - name: CV
+        url: https://pedroabelin.com/uploads/pedro_abelin_cv_pt.pdf
+        weight: 60
+
+es:
+  languageCode: es
+  languageName: Español
+  contentDir: content/es
+  weight: 3
+  params:
+    locale:
+      date_format: '02/01/2006'
+      time_format: '15:04'
+  menus:
+    main:
+      - name: Inicio
+        url: /es/
+        weight: 10
+      - name: Investigación
+        url: /es/research/
+        weight: 20
+      - name: Docencia
+        url: /es/teaching/
+        weight: 30
+      - name: Textos
+        url: /es/writing/
+        weight: 40
+      - name: Medios
+        url: /es/media/
+        weight: 50
+      - name: CV
+        url: https://pedroabelin.com/uploads/pedro_abelin_cv.pdf
+        weight: 60
