@@ -41,6 +41,9 @@ pt:
   contentDir: content/pt
   weight: 2
   params:
+    marketing:
+      seo:
+        description: 'Pedro Abelin, doutor em Government and Politics. Pesquisa em economia política internacional, comportamento político comparado e comunicação política na América Latina.'
     locale:
       date_format: '02/01/2006'
       time_format: '15:04'
@@ -79,6 +82,9 @@ es:
   contentDir: content/es
   weight: 3
   params:
+    marketing:
+      seo:
+        description: 'Pedro Abelin, doctor en Government and Politics. Investigación en economía política internacional, comportamiento político comparado y comunicación política en América Latina.'
     locale:
       date_format: '02/01/2006'
       time_format: '15:04'
