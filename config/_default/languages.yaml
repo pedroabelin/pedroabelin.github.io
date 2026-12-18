@@ -24,8 +24,16 @@ en:
         url: /media/
         weight: 50
       - name: CV
-        url: /uploads/pedro_abelin_cv.pdf
+        identifier: cv
         weight: 60
+      - name: English
+        parent: cv
+        url: /uploads/pedro_abelin_cv.pdf
+        weight: 1
+      - name: Portuguese
+        parent: cv
+        url: /uploads/pedro_abelin_cv_pt.pdf
+        weight: 2
 
 pt:
   languageCode: pt-br
@@ -54,8 +62,16 @@ pt:
         url: /pt/media/
         weight: 50
       - name: CV
-        url: https://pedroabelin.com/uploads/pedro_abelin_cv_pt.pdf
+        identifier: cv
         weight: 60
+      - name: Português
+        parent: cv
+        url: https://pedroabelin.com/uploads/pedro_abelin_cv_pt.pdf
+        weight: 1
+      - name: Inglês
+        parent: cv
+        url: https://pedroabelin.com/uploads/pedro_abelin_cv.pdf
+        weight: 2
 
 es:
   languageCode: es
@@ -84,5 +100,13 @@ es:
         url: /es/media/
         weight: 50
       - name: CV
-        url: https://pedroabelin.com/uploads/pedro_abelin_cv.pdf
+        identifier: cv
         weight: 60
+      - name: Inglés
+        parent: cv
+        url: https://pedroabelin.com/uploads/pedro_abelin_cv.pdf
+        weight: 1
+      - name: Portugués
+        parent: cv
+        url: https://pedroabelin.com/uploads/pedro_abelin_cv_pt.pdf
+        weight: 2
