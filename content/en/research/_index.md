@@ -6,9 +6,11 @@ sections:
     content:
       title: Selected peer-reviewed publications
       text: |
+        Abelin, Pedro, & Pearson, Margaret M. (forthcoming). *Shunning the golden goose: How polarization and populism incentivize Brazil's rightists to reject China*. **Latin American Politics and Society**.
+
         Abelin, Pedro. (2026). *Media consumption and perceptions of China: Evidence from Brazil*. **Latin American Politics and Society**. [Paper here](https://www.cambridge.org/core/journals/latin-american-politics-and-society/article/media-consumption-and-perceptions-of-china-evidence-from-brazil/5664D45EB5D998ABBCF95C06B7E88099)
 
-        Abelin, Pedro, & Pearson, Margaret M. (2026). *Economic benefactor or risky dependence? Ambivalence in China-Brazil agribusiness ties*. **Journal of Politics in Latin America**. *(in press)* [Paper here](https://journals.sagepub.com/doi/full/10.1177/1866802X261434254)
+        Abelin, Pedro, & Pearson, Margaret M. (2026). *Economic benefactor or risky dependence? Ambivalence in China-Brazil agribusiness ties*. **Journal of Politics in Latin America**. [Paper here](https://journals.sagepub.com/doi/full/10.1177/1866802X261434254)
 
         Abelin, Pedro, & Pearson, Margaret M. (2025). *The ties that bind?: Affinity and challenges in contemporary Brazil-China relations*. **Global Society**, pp. 1–27. [Paper here](https://www.tandfonline.com/doi/abs/10.1080/13600826.2025.2578467)
 
