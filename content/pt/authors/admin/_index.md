@@ -27,7 +27,7 @@ highlight_name: true
 website: ""
 ---
 
-Olá! Meu nome é Pedro Abelin. Sou doutor em Government and Politics pela University of Maryland (2026), pesquisador de pós-doutorado no Instituto Nacional de Ciência e Tecnologia Transformações da Participação, do Associativismo e do Confronto Político (INCT Participa) e consultor da UNESCO no Brasil junto à Secretaria Executiva do Ministério da Educação. Também sou membro do [Interdisciplinary Laboratory of Computational Social Science (iLCSS)](https://ilcss.umd.edu), da University of Maryland, e do Resocie, da Universidade de Brasília.
+Olá! Meu nome é Pedro Abelin. Sou doutor em Government and Politics pela University of Maryland (2026), pesquisador de pós-doutorado no Instituto Nacional de Ciência e Tecnologia Transformações da Participação, do Associativismo e do Confronto Político (INCT Participa) e consultor da UNESCO no Brasil junto à Secretaria Executiva do Ministério da Educação. Também sou membro do [Interdisciplinary Laboratory of Computational Social Science (iLCSS)](https://ilcss.umd.edu), da University of Maryland, e do [Resocie](https://resocie.org), da Universidade de Brasília.
 
 Minha pesquisa trata de economia política internacional, comportamento político comparado e comunicação política, com foco regional na América Latina. Estudo as relações Brasil–China, o populismo e a forma como o consumo de mídia molda atitudes e comportamentos políticos em contextos polarizados.
 
